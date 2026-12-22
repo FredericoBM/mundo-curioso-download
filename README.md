@@ -4,7 +4,7 @@ Jogo de aventura feito no Luanti, para Windows.
 
 ## Baixar
 
-**[Baixar o Mundo Curioso 0.7.3 (Windows, 49 MB)](https://github.com/FredericoBM/mundo-curioso-download/raw/main/MundoCurioso-0.7.3-windows.zip)**
+**[Baixar o Mundo Curioso 0.8.0 (Windows, 51 MB)](https://github.com/FredericoBM/mundo-curioso-download/raw/main/MundoCurioso-0.8.0-windows.zip)**
 
 ## Como jogar
 
