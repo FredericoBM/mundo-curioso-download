@@ -4,7 +4,7 @@ Jogo de aventura feito no Luanti, para Windows.
 
 ## Baixar
 
-**[Baixar o GalactiMine 0.15.1 (Windows, 52 MB)](https://github.com/FredericoBM/mundo-curioso-download/raw/main/GalactiMine-0.15.1-windows.zip)**
+**[Baixar o GalactiMine 0.15.2 (Windows, 52 MB)](https://github.com/FredericoBM/mundo-curioso-download/raw/main/GalactiMine-0.15.2-windows.zip)**
 
 ## Como jogar
 
